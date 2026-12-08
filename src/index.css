@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F6F2;
+    --bg-subtle: #EFECE6;
+    --navy: #0F1E36;
+    --teal: #0D9488;
+    --amber: #D97706;
+    --ink: #121926;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F7F6F2;
+    color: #121926;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: #F7F6F2;
+    overflow-x: hidden;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .rh-card {
+    @apply bg-white border border-border rounded-card shadow-card transition-all duration-150;
+  }
+
+  .rh-card-interactive {
+    @apply bg-white border border-border rounded-card shadow-card transition-all duration-150 hover:border-border-strong hover:shadow-md active:scale-[0.995];
+  }
+
+  .rh-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-navy px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-navy-light active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2;
+  }
+
+  .rh-btn-teal {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-teal px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-150 hover:bg-teal-dark active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2;
+  }
+
+  .rh-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-white border border-border px-4 py-2.5 text-sm font-semibold text-ink transition-all duration-150 hover:bg-canvas-subtle hover:border-border-strong active:scale-[0.98] disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2;
+  }
+
+  .rh-btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-ink-secondary transition-colors hover:bg-canvas-subtle hover:text-ink;
+  }
+
+  .rh-input {
+    @apply w-full rounded-xl border border-border bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-muted transition-colors focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/10;
+  }
+
+  .rh-label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-ink-secondary mb-1.5;
+  }
+
+  .rh-badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Safe area padding for iPhone PWA standalone display */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
