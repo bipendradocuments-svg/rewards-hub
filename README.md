@@ -4,6 +4,10 @@
 
 A modern, mobile-first Progressive Web App (PWA) for managing airline loyalty programmes, hotel memberships, credit card rewards, individual points expiry batches, travel bookings, vouchers, family pools, and valuation in one private command centre.
 
+## Live HTTPS URL (Mobile & iPhone PWA Ready)
+
+**https://bipendradocuments-svg.github.io/rewards-hub/**
+
 ---
 
 ## Key Capabilities
