@@ -280,6 +280,7 @@ describe('Rewards Hub Core Domain & IndexedDB Logic', () => {
     expect(draft.flightNumber).toBe('EK 501');
     expect(draft.departureAirport).toBe('BOM');
     expect(draft.arrivalAirport).toBe('DXB');
+    expect(draft.passengerName).toBe('Aarav Sharma');
     expect(draft.pointsDelta).toBe(2450);
 
     const demoTestDb = new RewardsHubDatabase('TestAssistantDemoDB');

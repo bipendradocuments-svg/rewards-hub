@@ -168,7 +168,7 @@ export function extractStructuredDraftFromText(
     detectedKind = 'hotel_booking';
   }
 
-  const passengerMatch = normalized.match(/(?:Passenger|Guest|Traveller|Member\s*Name)[:\s]+([A-Za-z][A-Za-z\s.]{2,35})/i);
+  const passengerMatch = normalized.match(/(?:Passenger|Guest|Traveller|Member[ \t]*Name)[: \t]+([A-Za-z][A-Za-z \t.]{2,35})/i);
   const passengerName = passengerMatch ? passengerMatch[1].trim() : undefined;
 
   return {
